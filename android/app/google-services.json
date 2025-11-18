@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "871936212782",
+    "project_id": "territory-capture-app-6f875",
+    "storage_bucket": "territory-capture-app-6f875.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871936212782:android:0657cff3f209533dfc84bf",
+        "android_client_info": {
+          "package_name": "com.example.territory_capture_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "871936212782-hg2ecursqjoheg64re1k68qgu4eblrh3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.territory_capture_app",
+            "certificate_hash": "84d585e5b4366cc4768104c7189c2df6bb78f8be"
+          }
+        },
+        {
+          "client_id": "871936212782-oh3edqm0tcibeg4m45esi02qeg6be1nu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZztHzu7Pfhzl060esEJSEOhPLOGlHCy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "871936212782-oh3edqm0tcibeg4m45esi02qeg6be1nu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "871936212782-8kkst60cbmphnm7e7ei3ghsqfvi32to3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.territoryCaptureApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
